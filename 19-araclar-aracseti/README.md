@@ -375,6 +375,7 @@ theHarvester -d sirket.com -b google,bing,shodan
 # Shodan — Internet cihaz arama
 shodan search "org:Hedef Şirket"
 
+- **Dark-Moon** - GPL-3.0 lisanslı, otonom yapay zeka destekli sızma testi platformu; keşif ve exploit doğrulama çıktılarıyla olay müdahale ekiplerinin sömürülebilirliği teyit etmesine yardımcı olur. Kendi sunucunuzda çalışır. https://github.com/ASCIT31/Dark-Moon
 # OSINT Framework
 # https://osintframework.com/
 
